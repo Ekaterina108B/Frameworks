@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,macro_f1,accuracy,roc_auc_ovr,mae,rmse,r2
+2,Linear models,classification,2. baseline,sklearn LogisticRegression,0.8254719494439351,0.8325358851674641,0.9746556809592197,,,
+2,Linear models,regression,2. baseline,sklearn LinearRegression,,,,1.5931067816608302,2.2116130871218327,0.5481628137889278
+2,Linear models,classification,3. improved,sklearn LogisticRegression,0.9656926451069786,0.9665071770334929,0.996455110565005,,,
+2,Linear models,regression,3. improved,sklearn Ridge,,,,1.554824499069061,2.161193712613084,0.56852954873101
+2,Linear models,classification,4. custom baseline,custom LogisticRegression,0.82318247277107,0.8301435406698564,0.9741779550659851,,,
+2,Linear models,regression,4. custom baseline,custom LinearRegression,,,,1.5931067816608302,2.2116130871218327,0.5481628137889278
+2,Linear models,classification,4. custom improved,custom LogisticRegression,0.9682369387094129,0.9688995215311005,0.9969772006294729,,,
+2,Linear models,regression,4. custom improved,custom Ridge,,,,1.5548244990690607,2.1611937126130862,0.5685295487310092
