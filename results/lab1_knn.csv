@@ -6,4 +6,4 @@ lab,algorithm,task,stage,model,macro_f1,accuracy,roc_auc_ovr,mae,rmse,r2
 1,KNN,classification,4. custom baseline,custom KNN,0.8707467606058401,0.8803827751196173,0.9693714306027517,,,
 1,KNN,regression,4. custom baseline,custom KNN,,,,1.5559808612440191,2.265277743145091,0.5259691745478539
 1,KNN,classification,4. custom improved,custom KNN,0.9638804151997226,0.9665071770334929,0.979482015071577,,,
-1,KNN,regression,4. custom improved,custom KNN,,,,1.5014344619393827,2.225788767574279,0.5423520082279697
+1,KNN,regression,4. custom improved,custom KNN,,,,1.5014344619393838,2.22578876757428,0.5423520082279696

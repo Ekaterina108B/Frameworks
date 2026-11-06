@@ -24,6 +24,7 @@ from sklearn.preprocessing import (
 )
 
 RANDOM_STATE = 42
+N_JOBS = 6  # число параллельных процессов для GridSearchCV и ансамблей
 TEST_SIZE = 0.2
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
