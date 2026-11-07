@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,macro_f1,accuracy,roc_auc_ovr,mae,rmse,r2
+3,Decision tree,classification,2. baseline,sklearn DecisionTree,0.9403206058653019,0.9425837320574163,0.96509902817124,,,
+3,Decision tree,regression,2. baseline,sklearn DecisionTree,,,,2.0645933014354068,3.033307920043569,0.15004356505997596
+3,Decision tree,classification,3. improved,sklearn DecisionTree,0.9753713645223623,0.9760765550239234,0.9854825621978333,,,
+3,Decision tree,regression,3. improved,sklearn DecisionTree,,,,1.6196322130643421,2.339329776989795,0.49447042759628435
+3,Decision tree,classification,4. custom baseline,custom DecisionTree,0.9336732864859557,0.9354066985645934,0.9608732877844416,,,
+3,Decision tree,regression,4. custom baseline,custom DecisionTree,,,,2.1363636363636362,3.0930544201376438,0.11623094557328228
+3,Decision tree,classification,4. custom improved,custom DecisionTree,0.9775089926867099,0.9784688995215312,0.9867867178123336,,,
+3,Decision tree,regression,4. custom improved,custom DecisionTree,,,,1.6196322130643412,2.339329776989794,0.4944704275962847
