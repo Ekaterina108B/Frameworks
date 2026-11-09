@@ -89,13 +89,23 @@ class _BaseTree(BaseEstimator):
         stats = self._split_stats(y)
         n_left = np.arange(1, n)  # разрез после позиции i: слева i + 1 объектов
         size_ok = (n_left >= m) & (n - n_left >= m)
-        features = range(X.shape[1])
-        if self._n_candidates < X.shape[1]:
-            features = self._rng.choice(X.shape[1], size=self._n_candidates, replace=False)
-        best_cost, best = np.inf, None
+        if self._n_candidates >= X.shape[1]:
+            features, limit = range(X.shape[1]), X.shape[1]
+        else:
+            # Случайный порядок признаков. Как в sklearn, в лимит max_features засчитываются все
+            # просмотренные признаки, в том числе постоянные в узле; дальше просмотр продолжается,
+            # только если все просмотренные признаки оказались постоянными
+            features, limit = self._rng.permutation(X.shape[1]), self._n_candidates
+        best_cost, best, visited, nonconst = np.inf, None, 0, False
         for f in features:
+            if visited >= limit and nonconst:
+                break
+            visited += 1
             order = np.argsort(X[:, f], kind="stable")
             xs = X[order, f]
+            if xs[-1] <= xs[0] + FEATURE_EPS:  # признак постоянен в узле
+                continue
+            nonconst = True
             valid = size_ok & (xs[1:] > xs[:-1] + FEATURE_EPS)  # порог только между различными значениями
             if not valid.any():
                 continue
