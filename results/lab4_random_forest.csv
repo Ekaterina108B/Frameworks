@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,macro_f1,accuracy,roc_auc_ovr,mae,rmse,r2
+4,Random forest,classification,2. baseline,sklearn RandomForest,0.9314499179460144,0.9330143540669856,0.9951068277416255,,,
+4,Random forest,regression,2. baseline,sklearn RandomForest,,,,1.5935406698564594,2.2659429842022734,0.5256907176814929
+4,Random forest,classification,3. improved,sklearn RandomForest,0.9826053708606209,0.9832535885167464,0.9998669984361593,,,
+4,Random forest,regression,3. improved,sklearn RandomForest,,,,1.5101494081468767,2.2000547019139485,0.5528732771887411
+4,Random forest,classification,4. custom baseline,custom RandomForest,0.9263987699451371,0.9282296650717703,0.9934361879533097,,,
+4,Random forest,regression,4. custom baseline,custom RandomForest,,,,1.5913636363636365,2.246834775228707,0.5336564846380293
+4,Random forest,classification,4. custom improved,custom RandomForest,0.9826053708606209,0.9832535885167464,0.9998064226134968,,,
+4,Random forest,regression,4. custom improved,custom RandomForest,,,,1.5136856724203174,2.200174312126096,0.5528246580558418
