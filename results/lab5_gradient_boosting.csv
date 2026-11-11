@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,macro_f1,accuracy,roc_auc_ovr,mae,rmse,r2
+5,Gradient boosting,classification,2. baseline,sklearn GradientBoosting,0.948506410522587,0.9497607655502392,0.9969112465090798,,,
+5,Gradient boosting,regression,2. baseline,sklearn GradientBoosting,,,,1.5749632553665653,2.2469426967258603,0.5336116841038496
+5,Gradient boosting,classification,3. improved,sklearn GradientBoosting,0.9803510251988078,0.9808612440191388,0.9998907472402526,,,
+5,Gradient boosting,regression,3. improved,sklearn GradientBoosting,,,,1.542665242940348,2.255087102156947,0.5302245575916964
+5,Gradient boosting,classification,4. custom baseline,custom GradientBoosting,0.948506410522587,0.9497607655502392,0.9969050685324786,,,
+5,Gradient boosting,regression,4. custom baseline,custom GradientBoosting,,,,1.578085165865605,2.253730035591691,0.5307897905027201
+5,Gradient boosting,classification,4. custom improved,custom GradientBoosting,0.9829323875788422,0.9832535885167464,0.9994556002468772,,,
+5,Gradient boosting,regression,4. custom improved,custom GradientBoosting,,,,1.54175390689566,2.25532604115016,0.5301250016873861
