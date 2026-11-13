@@ -134,8 +134,8 @@ def make_clf_pipe(model, scale=False, bmi=False, ordinal=False):
 def make_reg_pipe(model, scale=False, log_target=False, poly=False):
     """Пайплайн регрессии Abalone.
 
-    poly — квадраты и попарные произведения числовых признаков (до масштабирования);
-    log_target — модель обучается на log(1 + Rings), предсказания возвращаются в исходной шкале.
+    poly: квадраты и попарные произведения числовых признаков (до масштабирования);
+    log_target: модель обучается на log(1 + Rings), предсказания возвращаются в исходной шкале.
     """
     num_steps = []
     if poly:
@@ -167,7 +167,7 @@ def macro_f1(y_true, y_pred):
 def cv_score(pipe, X, y, cv, metric, train_drop=None) -> float:
     """Средняя метрика на кросс-валидации.
 
-    train_drop — булева маска (с тем же индексом, что X); отмеченные объекты удаляются
+    train_drop: булева маска (с тем же индексом, что X); отмеченные объекты удаляются
     только из обучающих фолдов, валидационные фолды не меняются.
     """
     if train_drop is not None and not train_drop.index.equals(X.index):
@@ -187,7 +187,7 @@ def greedy_hypotheses(evaluate, hypotheses, metric_name, higher_is_better=True):
     """Последовательная проверка гипотез: каждая добавляется к уже принятым и принимается,
     только если CV-метрика строго улучшилась.
 
-    evaluate(cfg) -> score; hypotheses — список (название, флаг).
+    evaluate(cfg) -> score; hypotheses: список (название, флаг).
     Возвращает (принятая конфигурация, её CV-метрика, таблица решений).
     """
     cfg = {}
